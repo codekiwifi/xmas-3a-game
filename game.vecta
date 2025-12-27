@@ -1,0 +1,8 @@
+title = "The Christmas 3A Game"
+main_script_path = "scripts/game.luau"
+logo_path = ""
+description = "A legit AAA game, not lying."
+tags = []
+loading_animation = "pixel"
+default_screen_width = 800
+default_screen_height = 600
